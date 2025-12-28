@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crypto Trading Bot - Legal Documents</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #1e1e1e 0%, #2d2d2d 100%);
+            color: #e0e0e0;
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #2c2c2c;
+            border-radius: 12px;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #4CAF50 0%, #2E7D32 100%);
+            padding: 40px 30px;
+            text-align: center;
+            color: white;
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+        }
+
+        .header p {
+            font-size: 1.1rem;
+            opacity: 0.95;
+        }
+
+        .nav {
+            display: flex;
+            background: #3c3c3c;
+            border-bottom: 2px solid #4CAF50;
+        }
+
+        .nav-btn {
+            flex: 1;
+            padding: 18px;
+            background: transparent;
+            border: none;
+            color: #9e9e9e;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border-bottom: 3px solid transparent;
+        }
+
+        .nav-btn:hover {
+            background: #454545;
+            color: #4CAF50;
+        }
+
+        .nav-btn.active {
+            color: #4CAF50;
+            border-bottom-color: #4CAF50;
+            background: #2c2c2c;
+        }
+
+        .content {
+            padding: 40px 30px;
+        }
+
+        .document {
+            display: none;
+        }
+
+        .document.active {
+            display: block;
+            animation: fadeIn 0.3s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h2 {
+            color: #4CAF50;
+            font-size: 1.8rem;
+            margin: 30px 0 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #3c3c3c;
+        }
+
+        h3 {
+            color: #66BB6A;
+            font-size: 1.3rem;
+            margin: 25px 0 12px;
+        }
+
+        p, li {
+            margin-bottom: 12px;
+            color: #c0c0c0;
+        }
+
+        ul {
+            margin-left: 25px;
+        }
+
+        .warning-box {
+            background: linear-gradient(135deg, #F44336 0%, #D32F2F 100%);
+            border-left: 5px solid #B71C1C;
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 8px;
+            color: white;
+        }
+
+        .info-box {
+            background: linear-gradient(135deg, #2196F3 0%, #1976D2 100%);
+            border-left: 5px solid #0D47A1;
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 8px;
+            color: white;
+        }
+
+        .success-box {
+            background: linear-gradient(135deg, #4CAF50 0%, #2E7D32 100%);
+            border-left: 5px solid #1B5E20;
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 8px;
+            color: white;
+        }
+
+        .footer {
+            background: #3c3c3c;
+            padding: 30px;
+            text-align: center;
+            border-top: 2px solid #4CAF50;
+        }
+
+        .last-updated {
+            background: #3c3c3c;
+            padding: 15px;
+            border-radius: 6px;
+            text-align: center;
+            margin-bottom: 30px;
+            color: #9e9e9e;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>⚡ Crypto Trading Bot</h1>
+            <p>Binance Futures Otomatik İşlem Botu - Yasal Dökümanlar</p>
+        </div>
+
+        <div class="nav">
+            <button class="nav-btn active" onclick="showDoc('privacy')">📋 Gizlilik Politikası</button>
+            <button class="nav-btn" onclick="showDoc('terms')">📜 Kullanım Şartları</button>
+            <button class="nav-btn" onclick="showDoc('risk')">⚠️ Risk Bildirimi</button>
+        </div>
+
+        <div class="content">
+            <div id="privacy" class="document active">
+                <div class="last-updated"><strong>Son Güncelleme:</strong> 29 Aralık 2024</div>
+                <h2>📋 Gizlilik Politikası</h2>
+                <p>Bu politika, verilerinizin nasıl toplandığını ve Binance API anahtarlarınızın nasıl korunduğunu açıklar.</p>
+                <div class="success-box">
+                    <h3>🔒 Veri Güvenliği</h3>
+                    <p>API anahtarlarınız uçtan uca şifrelenir ve asla üçüncü taraflarla paylaşılmaz.</p>
+                </div>
+                <h3>İletişim</h3>
+                <p>📧 support@autotradingbot.app</p>
+            </div>
+
+            <div id="terms" class="document">
+                <div class="last-updated"><strong>Son Güncelleme:</strong> 29 Aralık 2024</div>
+                <h2>📜 Kullanım Şartları</h2>
+                <p>Botu kullanarak tüm şartları kabul etmiş sayılırsınız.</p>
+                <div class="warning-box">
+                    <h3>⚠️ Sorumluluk Reddi</h3>
+                    <p>Yazılım hataları veya piyasa koşulları nedeniyle oluşabilecek kayıplardan kullanıcı sorumludur.</p>
+                </div>
+            </div>
+
+            <div id="risk" class="document">
+                <div class="last-updated"><strong>Son Güncelleme:</strong> 29 Aralık 2024</div>
+                <h2>⚠️ Risk Bildirimi</h2>
+                <div class="warning-box">
+                    <h3>🚨 Yüksek Risk Uyarısı</h3>
+                    <p>Kaldıraçlı işlemler sermayenizin tamamının kaybına neden olabilir.</p>
+                </div>
+                <ul>
+                    <li>Sadece kaybetmeyi göze aldığınız parayla işlem yapın.</li>
+                    <li>Botun geçmiş performansı gelecek sonuçları garanti etmez.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>© 2024 Crypto Trading Bot. Tüm hakları saklıdır.</p>
+            <p>🌐 Web: https://autotradingbot.app</p>
+        </div>
+    </div>
+
+    <script>
+        function showDoc(docId) {
+            const docs = document.querySelectorAll('.document');
+            docs.forEach(doc => doc.classList.remove('active'));
+            const buttons = document.querySelectorAll('.nav-btn');
+            buttons.forEach(btn => btn.classList.remove('active'));
+            document.getElementById(docId).classList.add('active');
+            event.currentTarget.classList.add('active');
+        }
+    </script>
+</body>
+</html>
